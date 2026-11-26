@@ -1,0 +1,2 @@
+#intro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+#intro-continue{position:absolute;left:50%;bottom:calc(8vh + env(safe-area-inset-bottom));transform:translateX(-50%)}

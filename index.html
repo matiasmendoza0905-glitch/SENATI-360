@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SENATI Río Negro · Recorrido virtual 360°</title>
+  <meta name="description" content="Recorrido virtual 360° de SENATI – Sede Río Negro, Junín, Perú.">
+  <meta name="theme-color" content="#061b4d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="js/vendor/pannellum/pannellum.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/welcome.css">
+  <link rel="stylesheet" href="css/transition.css">
+  <link rel="stylesheet" href="css/panorama.css">
+</head>
+<body>
+
+  <!-- 3. Visor (debajo de todo; se prepara mientras suena el video) -->
+  <main id="viewer" class="screen" aria-label="Visor panorámico 360°">
+    <div id="stage"></div>
+
+    <div id="locname" class="pill" hidden></div>
+    <p id="hint" class="hint" hidden>Arrastra para mirar alrededor · Pulsa la flecha para avanzar</p>
+    <div id="toast" class="toast" role="status" hidden></div>
+
+    <div class="controls" id="controls" hidden>
+      <button id="btn-zoom-in" type="button" aria-label="Acercar" title="Acercar">
+        <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+      <button id="btn-zoom-out" type="button" aria-label="Alejar" title="Alejar">
+        <svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
+      </button>
+      <button id="btn-full" type="button" aria-label="Pantalla completa" title="Pantalla completa">
+        <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+      </button>
+    </div>
+  </main>
+
+  <!-- 2. Video de transición -->
+  <section id="intro" class="screen" aria-hidden="true">
+    <video id="intro-video" playsinline preload="auto" disablepictureinpicture src="assets/videos/transicion.mp4"></video>
+    <button id="intro-continue" class="btn" type="button" hidden>Continuar</button>
+  </section>
+
+  <!-- 1. Bienvenida -->
+  <section id="welcome" class="screen">
+    <img class="map" src="assets/images/mapa-senati.jpg" alt="Mapa de ubicación de SENATI Río Negro">
+    <div class="shade"></div>
+    <div class="panel">
+      <p class="eyebrow">Recorrido virtual 360°</p>
+      <h1>SENATI<span>SEDE RÍO NEGRO</span></h1>
+      <p class="lead">Explora nuestra sede como si estuvieras aquí.</p>
+      <button id="btn-start" class="btn" type="button">INICIAR RECORRIDO</button>
+    </div>
+  </section>
+
+  <script src="js/vendor/pannellum/pannellum.js"></script>
+  <script src="js/locations.js"></script>
+  <script src="js/panorama.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/transition.js"></script>
+  <script src="js/welcome.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
